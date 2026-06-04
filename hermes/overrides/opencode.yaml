@@ -1,0 +1,6 @@
+# OpenCode platform overrides
+# Apply when the profile targets OpenCode Go as the inference provider.
+profile:
+  model:
+    provider: "opencode-go"
+    model: "deepseek-v4-flash"

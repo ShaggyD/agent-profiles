@@ -1,0 +1,6 @@
+# OpenAI platform overrides
+# Apply when the profile targets OpenAI as the inference provider.
+profile:
+  model:
+    provider: "openai"
+    model: "gpt-4o"

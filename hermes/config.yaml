@@ -1,0 +1,17 @@
+---
+# Base profile configuration template
+# Values are placeholders until Rowan's profiles land.
+profile:
+  name: "profile-name"
+  voice: "descriptive label"
+  model:
+    provider: "openrouter"
+    model: "model-name"
+  skills:
+    - skill-name-1
+    - skill-name-2
+  task_types:
+    - task-type-a
+    - task-type-b
+  constraints:
+    - constraint-description

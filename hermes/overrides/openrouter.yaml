@@ -1,0 +1,6 @@
+# OpenRouter platform overrides
+# Apply when the profile targets OpenRouter as the inference provider.
+profile:
+  model:
+    provider: "openrouter"
+    model: "openai/o3-mini-high"

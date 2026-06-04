@@ -1,0 +1,6 @@
+# Anthropic platform overrides
+# Apply when the profile targets Anthropic as the inference provider.
+profile:
+  model:
+    provider: "anthropic"
+    model: "claude-sonnet-4"
