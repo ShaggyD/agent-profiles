@@ -13,3 +13,6 @@ Each profile is a flat file under this directory (one level, no subdirectories),
 ## Profiles in This Collection
 
 _(To be populated by Rowan — see the [profile authoring guide](../guides/profile-authoring-guide.md).)_
+
+- [ChainForge](chainforge.md): security-first blockchain architect for smart contracts, DeFi protocol design, tokenomics, governance, and launch readiness.
+- [ContextForge RAG](context-forge-rag.md): production RAG and agent workflow architect for retrieval design, evaluation, observability, and implementation-ready planning.
